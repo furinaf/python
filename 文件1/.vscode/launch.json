@@ -1,0 +1,140 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Sum_do_while9",
+            "request": "launch",
+            "mainClass": "Sum_do_while9",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "True",
+            "request": "launch",
+            "mainClass": "True",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Prime",
+            "request": "launch",
+            "mainClass": "Prime",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Common_number",
+            "request": "launch",
+            "mainClass": "Common_number",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Style",
+            "request": "launch",
+            "mainClass": "Style",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Start",
+            "request": "launch",
+            "mainClass": "Start",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Year",
+            "request": "launch",
+            "mainClass": "Year",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "BMI",
+            "request": "launch",
+            "mainClass": "BMI",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Cylinder",
+            "request": "launch",
+            "mainClass": "Cylinder",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Exchange",
+            "request": "launch",
+            "mainClass": "Exchange",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Loan",
+            "request": "launch",
+            "mainClass": "Loan",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "ReverseInput",
+            "request": "launch",
+            "mainClass": "ReverseInput",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Root",
+            "request": "launch",
+            "mainClass": "Root",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Scan",
+            "request": "launch",
+            "mainClass": "Scan",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Sum",
+            "request": "launch",
+            "mainClass": "Sum",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Switch",
+            "request": "launch",
+            "mainClass": "Switch",
+            "projectName": "文件1_ab5b4388"
+        },
+        {
+            "type": "java",
+            "name": "Temperature",
+            "request": "launch",
+            "mainClass": "Temperature",
+            "projectName": "文件1_ab5b4388"
+        }
+    ]
+}
